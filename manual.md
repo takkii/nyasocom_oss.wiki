@@ -2,6 +2,14 @@
 
 > 好きな背景を入れて、好きなトップイメージを入れると自分用のRSSアンテナができるかも。
 
+```ruby
+# ./stand.rb 22行目を変更
+# url = 'http://github.com/takkii.atom'
+url = 'http://github.com/GitHubアカウント名.atom'
+```
+
+※ これで自分のGitHubでの活動履歴が見られるようになります。
+
 #### 動作するには
 
 ```markdown
