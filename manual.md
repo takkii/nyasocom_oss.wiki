@@ -13,13 +13,16 @@ url = 'http://github.com/GitHubアカウント名.atom'
 #### 動作するには
 
 ```markdown
+# GitHubからクローン
 git clone git@github.com:takkii/nyasocom_oss.git
 
+# クローン先に移動
 cd nyasocom_oss
 
 # Dockerで起動
 docker-compose build
 
+# Dockerからrackup
 docker-compose up
 ```
 
