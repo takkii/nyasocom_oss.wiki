@@ -17,9 +17,10 @@ git clone git@github.com:takkii/nyasocom_oss.git
 
 cd nyasocom_oss
 
-bundle install
+# Dockerで起動
+docker-compose build
 
-rackup
+docker-compose up
 ```
 
 [ローカルホスト](http://localhost:9292/)で確認します。
