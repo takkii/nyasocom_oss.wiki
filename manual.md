@@ -19,10 +19,10 @@ git clone git@github.com:takkii/nyasocom_oss.git
 # クローン先に移動
 cd nyasocom_oss
 
-# Dockerで起動
+# Docker、環境構築
 docker-compose build
 
-# Dockerからrackup
+# Docker、rackup起動
 docker-compose up
 ```
 
@@ -35,9 +35,9 @@ docker-compose up
 #### 追記
 
 ```markdown
-# 2022/08/31
+# 2022/10/25
 
-仕様、チェックボックスで進捗。
+※ 仕様、チェックボックス更新。
 ```
 
 - [x] Dockerコンテナ化、Nginx対応することでSSL化可能。
