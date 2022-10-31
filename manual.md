@@ -24,9 +24,15 @@ docker-compose build
 
 # Docker、rackup起動
 docker-compose up
+
+# Docker、デーモン起動
+docker-compose up -d
+
+# Docker、停止
+docker-compose down
 ```
 
-[ローカルホスト](http://localhost:9292/)で確認します。
+[ローカルホスト](http://localhost/)で確認します。
 
 #### 思い出
 
@@ -35,15 +41,15 @@ docker-compose up
 #### 追記
 
 ```markdown
-# 2022/10/25
+# 2022/10/31
 
 ※ 仕様、チェックボックス更新。
 ```
 
-- [x] Dockerコンテナ化、記述追加でNginx対応＆SSL化可能。運用、独自ドメインと稼働先サーバが必要。
+- [x] Dockerコンテナ化、記述追加でNginx対応済み、SSL化も可能。SSL対応には、独自ドメインと稼働先サーバが必要。
 
 - [x] 画像が表示されていた箇所のレイアウト調整。
 
-- [x] GitHubでスポンサーを募集しています。Vectorで登録後、寄付歓迎として公開時期は未定。
+- [x] GitHubでスポンサーを募集しています。Vectorで登録後、寄付歓迎として公開する時期は現在未定です。
 
 - [x] スポンサーボタンから任意の金額で、私のOSS活動を支えてください。
