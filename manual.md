@@ -12,9 +12,9 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 #### ローカル環境で実行
 
-既にWindowsなら、
+既にWindows環境ならば、
 
-RubyInstaller2でruby-3.1.3を入れている状態から始めます。
+※ RubyInstaller2でruby-3.1.3を入れてmsys2を設定している状態から始めます。
 
 ```markdown
 git clone git@github.com:takkii/nyasocom_oss.git
@@ -26,7 +26,7 @@ bundle update
 rackup
 ```
 
-[ローカルホスト](http://localhost:9292/)で確認。
+[ローカルホスト](http://localhost:9292/)で確認します。
 
 #### 動作するには
 
