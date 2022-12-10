@@ -10,6 +10,24 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 ※ これで自分のGitHubでの活動履歴が見られるようになります。
 
+#### ローカル環境で実行
+
+既にWindowsなら、
+
+RubyInstaller2でruby-3.1.3を入れている状態から始めます。
+
+```markdown
+git clone git@github.com:takkii/nyasocom_oss.git
+
+cd nyasocom_oss
+
+bundle update
+
+rackup
+```
+
+[ローカルホスト](http://localhost:9292/)で確認。
+
 #### 動作するには
 
 ```markdown
