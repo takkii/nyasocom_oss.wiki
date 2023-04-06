@@ -1,6 +1,6 @@
 ### にゃそこん初号機、OSS版。
 
-> 好きな背景を入れて、好きなトップイメージを入れると自分用のRSSアンテナができるかも。
+> RSSアンテナの枠組み、好きな背景などを入れてカスタマイズはそれぞれで。
 
 ```ruby
 # ./stand.rb 22行目を変更
@@ -12,9 +12,13 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 #### ローカル環境で実行
 
-既にWindows環境ならば、
+> 例
 
-※ RubyInstaller2でruby-3.1.3を入れてmsys2を設定している状態から始めます。
+- Windows環境
+- RubyInstaller2
+- Ruby-3.2.2 (Gemfile内更新: 2023/04/06)
+
+※ UNIXは、rbenvなどでruby-3.2.2を入れてください。
 
 ```markdown
 git clone git@github.com:takkii/nyasocom_oss.git
