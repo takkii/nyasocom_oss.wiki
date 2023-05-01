@@ -16,25 +16,38 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 #### ローカル環境で実行
 
-> 例
-
-- Windows環境
+- [ ] Windows
 - RubyInstaller2
 - Ruby-3.2.2
 
-※ UNIXは、rbenvなどでruby-3.2.2を入れてください。
+- [ ] UNIX (MacOS, Linuxkernel)
+- rbenv
+- ruby-3.2.2
+
+> gem install nyasocom_frame
 
 ```markdown
-git clone git@github.com:takkii/nyasocom_oss.git
+# ひな形自動生成
+heat new [フォルダ名]
 
-cd nyasocom_oss
+# 自動生成
+heat new example
 
+# 展開先へ移動(~/)
+cd
+
+# フォルダ構成先
+cd example
+
+# 依存ライブラリ解消
 bundle update
 
+# ローカルサーバ起動
 rackup
 ```
 
-[ローカルホスト](http://localhost:9292/)で確認します。
+|[にゃそこんフレーム](https://github.com/takkii/nyasocom_frame/wiki/manual)|[ローカルホスト確認](http://localhost:9292/)|
+|:-:|:-:|
 
 #### 動作するには
 
