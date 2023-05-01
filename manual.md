@@ -20,7 +20,7 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 - Windows環境
 - RubyInstaller2
-- Ruby-3.2.2 (Gemfile内更新: 2023/04/06)
+- Ruby-3.2.2
 
 ※ UNIXは、rbenvなどでruby-3.2.2を入れてください。
 
