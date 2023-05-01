@@ -92,6 +92,7 @@ diff-lcs, 1.5.0, "Artistic-2.0, GPL-2.0+, MIT"
 feedjira, 3.2.2, MIT
 himekuri, 0.1.8, MIT
 httparty, 0.21.0, MIT
+license_finder, 7.1.0, MIT
 loofah, 2.20.0, MIT
 mini_mime, 1.1.2, MIT
 multi_json, 1.15.0, MIT
@@ -105,16 +106,22 @@ rack, 2.2.7, MIT
 rack-protection, 3.0.6, MIT
 rack-test, 2.1.0, MIT
 rake, 13.0.6, MIT
+rexml, 3.2.5, "Simplified BSD"
 rspec, 3.12.0, MIT
 rspec-core, 3.12.2, MIT
 rspec-expectations, 3.12.3, MIT
 rspec-mocks, 3.12.5, MIT
 rspec-support, 3.12.0, MIT
 ruby2_keywords, 0.0.5, "Simplified BSD, ruby"
+rubyzip, 2.3.2, "Simplified BSD"
 sax-machine, 1.3.2, MIT
 sinatra, 3.0.6, MIT
 sinatra-contrib, 3.0.6, MIT
+thor, 1.2.1, MIT
 tilt, 2.1.0, MIT
+tomlrb, 2.0.3, MIT
+with_env, 1.1.0, MIT
+xml-simple, 1.1.9, MIT
 ```
 
 更新： 2023/05/01
