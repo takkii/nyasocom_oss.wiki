@@ -77,3 +77,42 @@ docker-compose down
 - [x] GitHubでスポンサーを募集しています。RSSアンテナを使うときに検討願います。
 
 - [x] スポンサーボタンから任意の金額で、私のOSS活動を支えてください。
+
+#### 依存ライブラリ
+
+```markdown
+LicenseFinder::Bundler: is active
+
+Dependencies that need approval:
+bundler, 2.4.12, MIT
+crass, 1.0.6, MIT
+diff-lcs, 1.5.0, "Artistic-2.0, GPL-2.0+, MIT"
+feedjira, 3.2.2, MIT
+himekuri, 0.1.8, MIT
+httparty, 0.21.0, MIT
+loofah, 2.20.0, MIT
+mini_mime, 1.1.2, MIT
+multi_json, 1.15.0, MIT
+multi_xml, 0.6.0, MIT
+mustermann, 3.0.0, MIT
+nio4r, 2.5.9, MIT
+nokogiri, 1.14.3, MIT
+puma, 6.2.2, "New BSD"
+racc, 1.6.2, "Simplified BSD, ruby"
+rack, 2.2.7, MIT
+rack-protection, 3.0.6, MIT
+rack-test, 2.1.0, MIT
+rake, 13.0.6, MIT
+rspec, 3.12.0, MIT
+rspec-core, 3.12.2, MIT
+rspec-expectations, 3.12.3, MIT
+rspec-mocks, 3.12.5, MIT
+rspec-support, 3.12.0, MIT
+ruby2_keywords, 0.0.5, "Simplified BSD, ruby"
+sax-machine, 1.3.2, MIT
+sinatra, 3.0.6, MIT
+sinatra-contrib, 3.0.6, MIT
+tilt, 2.1.0, MIT
+```
+
+更新： 2023/05/01
