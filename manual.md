@@ -78,7 +78,9 @@ docker-compose down
 
 - [x] スポンサーボタンから任意の金額で、私のOSS活動を支えてください。
 
-#### 依存ライブラリ
+#### 依存ライブラリのライセンス
+
+> license_finder
 
 ```markdown
 LicenseFinder::Bundler: is active
