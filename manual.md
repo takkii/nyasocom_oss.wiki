@@ -16,13 +16,15 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 #### ローカル環境で実行
 
-- [ ] Windows
+- [_] Windows
 - RubyInstaller2
 - Ruby-3.2.2
 
-- [ ] UNIX (MacOS, Linuxkernel)
+- [_] UNIX (MacOS, Linuxkernel)
 - rbenv
 - ruby-3.2.2
+
+※ 必須、gitコマンド必要とgithubに公開鍵登録です。
 
 > gem install nyasocom_frame
 
