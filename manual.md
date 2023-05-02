@@ -16,11 +16,11 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 #### ローカル環境で実行
 
-- [_] Windows
+- [x] Windows
 - RubyInstaller2
 - Ruby-3.2.2
 
-- [_] UNIX (MacOS, Linuxkernel)
+- [x] UNIX (MacOS, Linuxkernel)
 - rbenv
 - ruby-3.2.2
 
