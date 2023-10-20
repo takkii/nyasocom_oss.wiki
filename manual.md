@@ -134,11 +134,11 @@ rubyzip, 2.3.2, "Simplified BSD"
 sax-machine, 1.3.2, MIT
 sinatra, 3.1.0, MIT
 sinatra-contrib, 3.1.0, MIT
-thor, 1.2.2, MIT
+thor, 1.3.0, MIT
 tilt, 2.3.0, MIT
 tomlrb, 2.0.3, MIT
 with_env, 1.1.0, MIT
 xml-simple, 1.1.9, MIT
 ```
 
-更新： 2023/10/15
+更新： 2023/10/20
