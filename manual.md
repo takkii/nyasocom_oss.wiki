@@ -29,14 +29,21 @@ url = 'http://github.com/GitHubアカウント名.atom'
 > gem install nyasocom_frame
 
 ```markdown
+# ライセンス情報
+heat
+
+# バージョン表記
+heat -v
+
+# nyasocom生成
+heat init
+
 # ひな形自動生成
 heat new [フォルダ名]
-
-# 自動生成
 heat new example
 
-# 展開先へ移動(~/)
-cd
+# ヘルプ、ドキュメント
+heat -h
 
 # フォルダ構成先
 cd example
@@ -51,12 +58,9 @@ rackup
 |[にゃそこんフレーム](https://github.com/takkii/nyasocom_frame/wiki/manual)|[ローカルホスト確認](http://localhost:9292/)|
 |:-:|:-:|
 
-#### 動作するには
+#### コンテナ化
 
 ```markdown
-# GitHubからクローン
-git clone git@github.com:takkii/nyasocom_oss.git
-
 # クローン先に移動
 cd nyasocom_oss
 
