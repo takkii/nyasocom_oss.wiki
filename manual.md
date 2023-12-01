@@ -28,6 +28,14 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 > gem install nyasocom_frame
 
+#### にゃそこんOSS生成後
+
+> cd nyasocom_oss
+
+> gem install himekuri-0.1.8.gem
+
+※ himekuriは、依存ライブラリです。
+
 ```markdown
 # ライセンス情報
 heat
