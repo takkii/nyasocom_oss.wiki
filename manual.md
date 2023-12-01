@@ -17,7 +17,7 @@ url = 'http://github.com/GitHubアカウント名.atom'
 #### ローカル環境で実行
 
 - [x] Windows
-- RubyInstaller2
+- RubyInstaller2 or Scoop
 - Ruby-3.2.2
 
 - [x] UNIX (MacOS, Linuxkernel)
@@ -27,14 +27,6 @@ url = 'http://github.com/GitHubアカウント名.atom'
 ※ 必須、gitコマンド必要とgithubに公開鍵登録です。
 
 > gem install nyasocom_frame
-
-#### にゃそこんOSS生成後
-
-> cd nyasocom_oss
-
-> gem install himekuri-0.1.8.gem
-
-※ himekuriは、依存ライブラリです。
 
 ```markdown
 # ライセンス情報
