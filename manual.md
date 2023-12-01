@@ -99,6 +99,8 @@ docker-compose down
 
 - [x] スポンサーボタンから任意の金額で、私のOSS活動を支えてください。
 
+- [x] 自作、himekuriの依存を解消しました。
+
 #### 依存ライブラリのライセンス
 
 > license_finder
@@ -107,26 +109,25 @@ docker-compose down
 LicenseFinder::Bundler: is active
 
 Dependencies that need approval:
-bundler, 2.4.20, MIT
+bundler, 2.4.22, MIT
 crass, 1.0.6, MIT
 diff-lcs, 1.5.0, "Artistic-2.0, GPL-2.0+, MIT"
 feedjira, 3.2.2, MIT
-himekuri, 0.1.8, MIT
 httparty, 0.21.0, MIT
 license_finder, 7.1.0, MIT
-loofah, 2.21.4, MIT
+loofah, 2.22.0, MIT
 mini_mime, 1.1.5, MIT
 multi_json, 1.15.0, MIT
 multi_xml, 0.6.0, MIT
 mustermann, 3.0.0, MIT
-nio4r, 2.5.9, MIT
-nokogiri, 1.15.4, MIT
+nio4r, 2.7.0, "MIT AND (BSD-2-Clause OR GPL-2.0-or-later)"
+nokogiri, 1.15.5, MIT
 puma, 6.4.0, "New BSD"
-racc, 1.7.1, "Simplified BSD, ruby"
+racc, 1.7.3, "Simplified BSD, ruby"
 rack, 2.2.8, MIT
 rack-protection, 3.1.0, MIT
 rack-test, 2.1.0, MIT
-rake, 13.0.6, MIT
+rake, 13.1.0, MIT
 rexml, 3.2.6, "Simplified BSD"
 rspec, 3.12.0, MIT
 rspec-core, 3.12.2, MIT
@@ -145,4 +146,4 @@ with_env, 1.1.0, MIT
 xml-simple, 1.1.9, MIT
 ```
 
-更新： 2023/10/20
+更新： 2023/12/01
