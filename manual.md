@@ -12,21 +12,13 @@
 url = 'http://github.com/GitHubアカウント名.atom'
 ```
 
-※ これで自分のGitHubでの活動履歴が見られるようになります。
+#### GitHubからtakkii/nyasocom_frameを複製
 
-#### ローカル環境で実行
-
-- [x] Windows
-- RubyInstaller2 or Scoop
-- Ruby-3.2.2
-
-- [x] UNIX (MacOS, Linuxkernel)
-- rbenv
-- ruby-3.2.2
-
-※ 必須、gitコマンド必要とgithubに公開鍵登録です。
+> gem build nyasocom_frame.gemspec
 
 > gem install nyasocom_frame
+
+※ nyasocom_frameをWebフレームワークとして使います。
 
 ```markdown
 # ライセンス情報
@@ -99,51 +91,51 @@ docker-compose down
 
 - [x] スポンサーボタンから任意の金額で、私のOSS活動を支えてください。
 
-- [x] 自作、himekuriの依存を解消しました。
-
 #### 依存ライブラリのライセンス
 
 > license_finder
 
 ```markdown
-LicenseFinder::Bundler: is active
-
 Dependencies that need approval:
-bundler, 2.4.22, MIT
+base64, 0.2.0, "Simplified BSD, ruby"
+bigdecimal, 3.1.8, "Simplified BSD, ruby"
+bundler, 2.5.10, MIT
 crass, 1.0.6, MIT
-diff-lcs, 1.5.0, "Artistic-2.0, GPL-2.0+, MIT"
-feedjira, 3.2.2, MIT
-httparty, 0.21.0, MIT
-license_finder, 7.1.0, MIT
+csv, 3.3.0, "Simplified BSD, ruby"
+diff-lcs, 1.5.1, "Artistic-2.0, GPL-2.0-or-later, MIT"
+feedjira, 3.2.3, MIT
+httparty, 0.22.0, MIT
+license_finder, 7.2.1, MIT
 loofah, 2.22.0, MIT
 mini_mime, 1.1.5, MIT
 multi_json, 1.15.0, MIT
-multi_xml, 0.6.0, MIT
+multi_xml, 0.7.1, MIT
 mustermann, 3.0.0, MIT
-nio4r, 2.7.0, "MIT AND (BSD-2-Clause OR GPL-2.0-or-later)"
-nokogiri, 1.15.5, MIT
-puma, 6.4.0, "New BSD"
+nio4r, 2.7.3, "MIT, Simplified BSD"
+nokogiri, 1.16.4, MIT
+puma, 6.4.2, "New BSD"
 racc, 1.7.3, "Simplified BSD, ruby"
-rack, 2.2.8, MIT
-rack-protection, 3.1.0, MIT
+rack, 3.0.11, MIT
+rack-protection, 4.0.0, MIT
+rack-session, 2.0.0, MIT
 rack-test, 2.1.0, MIT
-rake, 13.1.0, MIT
+rake, 13.2.1, MIT
 rexml, 3.2.6, "Simplified BSD"
-rspec, 3.12.0, MIT
-rspec-core, 3.12.2, MIT
-rspec-expectations, 3.12.3, MIT
-rspec-mocks, 3.12.6, MIT
-rspec-support, 3.12.1, MIT
+rspec, 3.13.0, MIT
+rspec-core, 3.13.0, MIT
+rspec-expectations, 3.13.0, MIT
+rspec-mocks, 3.13.1, MIT
+rspec-support, 3.13.1, MIT
 ruby2_keywords, 0.0.5, "Simplified BSD, ruby"
 rubyzip, 2.3.2, "Simplified BSD"
 sax-machine, 1.3.2, MIT
-sinatra, 3.1.0, MIT
-sinatra-contrib, 3.1.0, MIT
-thor, 1.3.0, MIT
+sinatra, 4.0.0, MIT
+sinatra-contrib, 4.0.0, MIT
+thor, 1.3.1, MIT
 tilt, 2.3.0, MIT
 tomlrb, 2.0.3, MIT
 with_env, 1.1.0, MIT
 xml-simple, 1.1.9, MIT
 ```
 
-更新： 2023/12/01
+更新： 2024/05/13
