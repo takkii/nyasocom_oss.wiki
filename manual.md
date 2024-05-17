@@ -18,10 +18,10 @@
 
 ※ シンプルな設計です。他のカスタマイズも可能です。
 
-```ruby
-# ./stand.rb 22行目を変更
-# url = 'http://github.com/takkii.atom'
-url = 'http://github.com/GitHubアカウント名.atom'
+```markdown
+# ./stand.rb 22行目
+# url = 'http://github.com/(例:)GitHubアカウント名.atom'
+url = 'http://github.com/takkii.atom'
 ```
 
 #### GitHubからtakkii/nyasocom_frameを複製
