@@ -2,9 +2,21 @@
 
 > RSSアンテナの枠組み
 
-- 背景画像などのカスタマイズは各ユーザ側で行います。
+- 背景画像、カスタマイズ。
 
-- フォントもカスタマイズできるようにコメント化しました。
+```markdown
+# ./views/layout.erb 16行目
+<!-- body background='img/背景画像.gif' -->
+```
+
+- トップイメージ画像、カスタマイズ。
+
+```markdown
+# ./views/layout.erb 28行目
+<!-- img src='img/トップイメージ画像.gif' -->
+```
+
+※ シンプルな設計です。他のカスタマイズも可能です。
 
 ```ruby
 # ./stand.rb 22行目を変更
@@ -18,7 +30,7 @@ url = 'http://github.com/GitHubアカウント名.atom'
 
 > gem install nyasocom_frame
 
-※ nyasocom_frameをWebフレームワークとして使います。
+※ nyasocom_frame、nyasocom_ossのWebフレームワークとして使用できます。
 
 ```markdown
 # ライセンス情報
