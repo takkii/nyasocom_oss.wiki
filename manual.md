@@ -19,7 +19,7 @@
 ※ シンプルな設計です。他のカスタマイズも可能です。
 
 ```markdown
-# ./stand.rb 22行目
+# ./stand.rb 26行目
 # url = 'http://github.com/(例:)GitHubアカウント名.atom'
 url = 'http://github.com/takkii.atom'
 ```
