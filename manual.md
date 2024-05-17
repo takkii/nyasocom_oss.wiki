@@ -16,13 +16,15 @@
 <!-- img src='img/トップイメージ画像.gif' -->
 ```
 
-※ シンプルな設計です。他のカスタマイズも可能です。
+- RSSフィード取得先、GitHub:atom形式。
 
 ```markdown
 # ./stand.rb 26 line
 # url = 'http://github.com/GitHub_Account_Name.atom'
 url = 'http://github.com/takkii.atom'
 ```
+
+※ シンプルな設計です。他のカスタマイズも可能です。
 
 #### GitHubからtakkii/nyasocom_frameを複製
 
