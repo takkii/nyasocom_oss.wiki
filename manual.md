@@ -5,22 +5,22 @@
 - 背景画像、カスタマイズ。
 
 ```markdown
-# ./views/layout.erb 16行目
+# ./views/layout.erb 16 line
 <!-- body background='img/背景画像.gif' -->
 ```
 
 - トップイメージ画像、カスタマイズ。
 
 ```markdown
-# ./views/layout.erb 28行目
+# ./views/layout.erb 28 line
 <!-- img src='img/トップイメージ画像.gif' -->
 ```
 
 ※ シンプルな設計です。他のカスタマイズも可能です。
 
 ```markdown
-# ./stand.rb 26行目
-# url = 'http://github.com/(例:)GitHubアカウント名.atom'
+# ./stand.rb 26 line
+# url = 'http://github.com/GitHub_Account_Name.atom'
 url = 'http://github.com/takkii.atom'
 ```
 
