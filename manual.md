@@ -1,22 +1,12 @@
 ### にゃそこん初号機、OSS版。
 
-> RSSアンテナの枠組み
+- 背景色、設定済み。
 
-- 背景画像、カスタマイズ。
-
-```markdown
-# ./views/layout.erb 16 line
-<!-- body background='img/背景画像.gif' -->
-```
-
-- トップイメージ画像、カスタマイズ。
-
-```markdown
-# ./views/layout.erb 28 line
-<!-- img src='img/トップイメージ画像.gif' -->
-```
+- トップイメージ画像、設定済み。
 
 - RSSフィード取得先、GitHub:atom形式。
+
+※ デフォルトはtakkiiで設定してあります。
 
 ```markdown
 # ./stand.rb 26 line
@@ -24,29 +14,32 @@
 url = 'http://github.com/takkii.atom'
 ```
 
-※ シンプルな設計です。他のカスタマイズも可能です。
+※ シンプルな設計、カスタマイズも可能です。
 
-#### GitHub
-
-> cd nyasocom_oss
-
-> gem build nyasocom_oss.gemspec
-
-> gem install nyasocom
+#### takkii/nyasocom_frame
 
 ```markdown
-Please browzing http://localhost:9292
+# 複製後、bundle installします
+gem build nyasocom_frame.gemspec
 
-nyasocom command, Stop is Ctrl + C
+gem install nyasocom_frame
 ```
 
-※ 展開したプロジェクト上でnyasocomコマンドを実行できます。
-
-> gem build nyasocom_frame.gemspec
-
-> gem install nyasocom_frame
-
 ※ nyasocom_ossのWebフレームワークとして使用できます。
+
+#### 環境構築と起動
+
+```markdown
+cd nyasocom_oss
+
+bundle install
+
+gem build nyasocom_oss.gemspec
+
+gem install nyasocom
+```
+
+※ 展開したプロジェクト上でnyasocomを実行します。
 
 ```markdown
 # ライセンス情報
