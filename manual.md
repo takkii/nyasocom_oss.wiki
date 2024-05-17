@@ -26,13 +26,27 @@ url = 'http://github.com/takkii.atom'
 
 ※ シンプルな設計です。他のカスタマイズも可能です。
 
-#### GitHubからtakkii/nyasocom_frameを複製
+#### GitHub
+
+> cd nyasocom_oss
+
+> gem build nyasocom_oss.gemspec
+
+> gem install nyasocom
+
+```markdown
+Please browzing http://localhost:9292
+
+nyasocom command, Stop is Ctrl + C
+```
+
+※ 展開したプロジェクト上でnyasocomコマンドを実行できます。
 
 > gem build nyasocom_frame.gemspec
 
 > gem install nyasocom_frame
 
-※ nyasocom_frame、nyasocom_ossのWebフレームワークとして使用できます。
+※ nyasocom_ossのWebフレームワークとして使用できます。
 
 ```markdown
 # ライセンス情報
@@ -41,7 +55,7 @@ heat
 # バージョン表記
 heat -v
 
-# nyasocom生成
+# nyasocom_ossを複製
 heat init
 
 # ひな形自動生成
@@ -59,6 +73,10 @@ bundle update
 
 # ローカルサーバ起動
 rackup
+
+or
+
+nyasocom
 ```
 
 |[にゃそこんフレーム](https://github.com/takkii/nyasocom_frame/wiki/manual)|[ローカルホスト確認](http://localhost:9292/)|
@@ -104,6 +122,8 @@ docker-compose down
 - [x] GitHubでスポンサーを募集しています。RSSアンテナを使うときに検討願います。
 
 - [x] スポンサーボタンから任意の金額で、私のOSS活動を支えてください。
+
+- [x] Rubygems、GitHub Packageに登録。使いやすく進化しました。
 
 #### 依存ライブラリのライセンス
 
