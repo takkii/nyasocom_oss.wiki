@@ -112,7 +112,7 @@ multi_json, 1.15.0, MIT
 multi_xml, 0.7.1, MIT
 mustermann, 3.0.0, MIT
 nio4r, 2.7.3, "MIT, Simplified BSD"
-nokogiri, 1.16.4, MIT
+nokogiri, 1.16.5, MIT
 puma, 6.4.2, "New BSD"
 racc, 1.7.3, "Simplified BSD, ruby"
 rack, 3.0.11, MIT
@@ -120,7 +120,7 @@ rack-protection, 4.0.0, MIT
 rack-session, 2.0.0, MIT
 rack-test, 2.1.0, MIT
 rake, 13.2.1, MIT
-rexml, 3.2.6, "Simplified BSD"
+rexml, 3.2.8, "Simplified BSD"
 rspec, 3.13.0, MIT
 rspec-core, 3.13.0, MIT
 rspec-expectations, 3.13.0, MIT
@@ -131,6 +131,7 @@ rubyzip, 2.3.2, "Simplified BSD"
 sax-machine, 1.3.2, MIT
 sinatra, 4.0.0, MIT
 sinatra-contrib, 4.0.0, MIT
+strscan, 3.1.0, "Simplified BSD, ruby"
 thor, 1.3.1, MIT
 tilt, 2.3.0, MIT
 tomlrb, 2.0.3, MIT
@@ -138,4 +139,4 @@ with_env, 1.1.0, MIT
 xml-simple, 1.1.9, MIT
 ```
 
-更新： 2024/05/13
+更新： 2024/05/17
