@@ -131,6 +131,7 @@ crass, 1.0.6, MIT
 csv, 3.3.0, "Simplified BSD, ruby"
 diff-lcs, 1.5.1, "Artistic-2.0, GPL-2.0-or-later, MIT"
 feedjira, 3.2.3, MIT
+htmlbeautifier, 1.4.3, MIT
 httparty, 0.22.0, MIT
 license_finder, 7.2.1, MIT
 loofah, 2.22.0, MIT
@@ -166,4 +167,4 @@ with_env, 1.1.0, MIT
 xml-simple, 1.1.9, MIT
 ```
 
-更新： 2024/05/17
+更新： 2024/05/18
