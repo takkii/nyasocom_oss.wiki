@@ -118,6 +118,8 @@ docker-compose down
 
 - [x] Rubygems、GitHub Packageに登録。使いやすく進化しました。
 
+- [x] nyasocomコマンド、rackupを使わず起動します。
+
 #### 依存ライブラリのライセンス
 
 > license_finder
