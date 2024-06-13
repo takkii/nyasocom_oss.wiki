@@ -118,7 +118,7 @@ docker-compose down
 
 - [x] Rubygems、GitHub Packageに登録。使いやすく進化しました。
 
-- [x] nyasocomコマンド、rackupを使わず起動します。
+- [x] nyasocomコマンド、rackupに依存しています。直接、stand.rbを起動します。
 
 #### 依存ライブラリのライセンス
 
