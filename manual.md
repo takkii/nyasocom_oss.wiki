@@ -73,7 +73,7 @@ or
 
 nyasocom
 
-# これでrss.xmlを更新できます。
+# rss.xmlのRSSフィードを更新
 
 > cd nyasocom_oss/web
 
