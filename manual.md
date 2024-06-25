@@ -130,6 +130,8 @@ docker-compose down
 
 - [x] nyasocomコマンド、rackupに依存しています。直接、stand.rbを起動します。
 
+- [x] rss.xmlを作成することで、インターネット接続を必要としない仕様にしました。
+
 #### 依存ライブラリのライセンス
 
 > license_finder
