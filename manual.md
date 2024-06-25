@@ -8,15 +8,7 @@
 
 - [任意] インターネット接続、RSSフィード取得するためです。
 
-> cd web
-
-> ruby feedjira.rb
-
-- これでrss.xmlを更新できます。
-
 ※ デフォルトはtakkiiで設定してあります。
-
-※ rss.xmlを更新、最近の投稿日を更新するために必要です。
 
 ```markdown
 # ./stand.rb 26 line
@@ -80,6 +72,14 @@ rackup
 or
 
 nyasocom
+
+# これでrss.xmlを更新できます。
+
+> cd web
+
+> ruby feedjira.rb
+
+※ rss.xmlを更新、最近の投稿日を更新するために必要です。
 ```
 
 |[にゃそこんフレーム](https://github.com/takkii/nyasocom_frame/wiki/manual)|[ローカルホスト確認](http://localhost:9292/)|
