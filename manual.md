@@ -138,7 +138,7 @@ docker-compose down
 Dependencies that need approval:
 base64, 0.2.0, "Simplified BSD, ruby"
 bigdecimal, 3.1.8, "Simplified BSD, ruby"
-bundler, 2.5.10, MIT
+bundler, 2.5.11, MIT
 crass, 1.0.6, MIT
 csv, 3.3.0, "Simplified BSD, ruby"
 diff-lcs, 1.5.1, "Artistic-2.0, GPL-2.0-or-later, MIT"
@@ -155,13 +155,13 @@ nio4r, 2.7.3, "MIT, Simplified BSD"
 nokogiri, 1.16.6, MIT
 puma, 6.4.2, "New BSD"
 racc, 1.8.0, "Simplified BSD, ruby"
-rack, 3.1.3, MIT
+rack, 3.1.4, MIT
 rack-protection, 4.0.0, MIT
 rack-session, 2.0.0, MIT
 rack-test, 2.1.0, MIT
 rackup, 2.1.0, MIT
 rake, 13.2.1, MIT
-rexml, 3.3.0, "Simplified BSD"
+rexml, 3.3.1, "Simplified BSD"
 rspec, 3.13.0, MIT
 rspec-core, 3.13.0, MIT
 rspec-expectations, 3.13.1, MIT
@@ -181,4 +181,4 @@ with_env, 1.1.0, MIT
 xml-simple, 1.1.9, MIT
 ```
 
-更新： 2024/06/14
+更新： 2024/06/25
