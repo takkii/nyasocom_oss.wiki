@@ -75,11 +75,13 @@ nyasocom
 
 # これでrss.xmlを更新できます。
 
-> cd web
+> cd nyasocom_oss/web
+
+> rm .\rss.xml
 
 > ruby feedjira.rb
 
-※ rss.xmlを更新、最近の投稿日を更新するために必要です。
+※ rss.xmlを削除してから再度、対象ファイルを生成してください。
 ```
 
 |[にゃそこんフレーム](https://github.com/takkii/nyasocom_frame/wiki/manual)|[ローカルホスト確認](http://localhost:9292/)|
