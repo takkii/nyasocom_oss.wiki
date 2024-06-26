@@ -6,10 +6,6 @@
 
 - インターネット接続が必須ではなくなりました。
 
-- [任意] インターネット接続、RSSフィード取得するためです。
-
-※ デフォルトはtakkiiで設定してあります。
-
 ```markdown
 # ./stand.rb 26 line
 # url = 'http://github.com/GitHub_Account_Name.atom'
@@ -73,7 +69,7 @@ or
 
 nyasocom
 
-# rss.xmlのRSSフィードを更新
+# GitHub/takkii (初期値)、rss.xmlのRSSフィードを更新
 
 > cd nyasocom_oss/web
 
