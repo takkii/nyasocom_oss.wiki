@@ -73,7 +73,7 @@ nyasocom
 
 > cd nyasocom_oss/web
 
-> rm .\rss.xml
+> rm -rf rss.xml
 
 > ruby feedjira.rb
 
