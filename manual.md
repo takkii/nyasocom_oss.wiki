@@ -132,6 +132,8 @@ docker-compose down
 
 - [x] RSSフィード、レイアウトを書き出す前に戻しました。ハイパーリンクを解除しました。
 
+- [x] neoruby-debugger側新機能対応、Rubygems/readaptをnyasocom_oss/Gemfileに追加しました。
+
 #### 依存ライブラリのライセンス
 
 > license_finder
