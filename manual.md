@@ -139,13 +139,17 @@ docker-compose down
 > license_finder
 
 ```markdown
+LicenseFinder::Bundler: is active for '/home/takkii/GitHub/nyasocom_oss'
+
 Dependencies that need approval:
+backport, 1.2.0, MIT
 base64, 0.2.0, "Simplified BSD, ruby"
 bigdecimal, 3.1.8, "Simplified BSD, ruby"
-bundler, 2.5.11, MIT
+bundler, 2.5.14, MIT
 crass, 1.0.6, MIT
 csv, 3.3.0, "Simplified BSD, ruby"
 diff-lcs, 1.5.1, "Artistic-2.0, GPL-2.0-or-later, MIT"
+eventmachine, 1.2.7, "GPL-2.0, ruby"
 feedjira, 3.2.3, MIT
 htmlbeautifier, 1.4.3, MIT
 httparty, 0.22.0, MIT
@@ -157,14 +161,16 @@ multi_xml, 0.7.1, MIT
 mustermann, 3.0.0, MIT
 nio4r, 2.7.3, "MIT, Simplified BSD"
 nokogiri, 1.16.6, MIT
+observer, 0.1.2, "Simplified BSD, ruby"
 puma, 6.4.2, "New BSD"
 racc, 1.8.0, "Simplified BSD, ruby"
-rack, 3.1.4, MIT
+rack, 3.1.6, MIT
 rack-protection, 4.0.0, MIT
 rack-session, 2.0.0, MIT
 rack-test, 2.1.0, MIT
 rackup, 2.1.0, MIT
 rake, 13.2.1, MIT
+readapt, 2.0.0, MIT
 rexml, 3.3.1, "Simplified BSD"
 rspec, 3.13.0, MIT
 rspec-core, 3.13.0, MIT
@@ -178,11 +184,11 @@ sinatra, 4.0.0, MIT
 sinatra-contrib, 4.0.0, MIT
 strscan, 3.1.0, "Simplified BSD, ruby"
 thor, 1.3.1, MIT
-tilt, 2.3.0, MIT
+tilt, 2.4.0, MIT
 tomlrb, 2.0.3, MIT
 webrick, 1.8.1, "Simplified BSD, ruby"
 with_env, 1.1.0, MIT
 xml-simple, 1.1.9, MIT
 ```
 
-更新： 2024/06/25
+更新： 2024/07/07
