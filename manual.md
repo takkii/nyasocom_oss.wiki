@@ -130,7 +130,9 @@ docker-compose down
 
 - [x] rss.xmlを生成しRSSフィードを書き出すことで、毎回インターネットアクセスを必要としない仕様にしました。
 
-- [x] RSSフィード、レイアウトを修正前に戻しました。ハイパーリンクもあります。
+- [x] RSSフィード、レイアウトを起動時feedjiraで読み込んでいたときに戻しました。前回と同じハイパーリンクもあります。
+
+- [x] RSSフィード、時差に対応しました。日本時間で表示します。
 
 - [x] neoruby-debugger側新機能対応、Rubygems/readaptをnyasocom_oss/Gemfileに追加しました。
 
