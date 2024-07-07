@@ -130,7 +130,7 @@ docker-compose down
 
 - [x] rss.xmlを生成しRSSフィードを書き出すことで、毎回インターネットアクセスを必要としない仕様にしました。
 
-- [x] RSSフィード、レイアウトを書き出す前に戻しました。ハイパーリンクを解除しました。
+- [x] RSSフィード、レイアウトを修正前に戻しました。ハイパーリンクもあります。
 
 - [x] neoruby-debugger側新機能対応、Rubygems/readaptをnyasocom_oss/Gemfileに追加しました。
 
