@@ -139,8 +139,6 @@ docker-compose down
 > license_finder
 
 ```markdown
-LicenseFinder::Bundler: is active for '/home/takkii/GitHub/nyasocom_oss'
-
 Dependencies that need approval:
 backport, 1.2.0, MIT
 base64, 0.2.0, "Simplified BSD, ruby"
