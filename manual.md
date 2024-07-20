@@ -90,16 +90,16 @@ nyasocom
 cd nyasocom_oss
 
 # Docker、環境構築
-docker-compose build
+docker compose build
 
 # Docker、rackup起動
-docker-compose up
+docker compose up
 
 # Docker、デーモン起動
-docker-compose up -d
+docker compose up -d
 
 # Docker、停止
-docker-compose down
+docker compose down
 ```
 
 [ローカルホスト](http://localhost/)で確認します。
