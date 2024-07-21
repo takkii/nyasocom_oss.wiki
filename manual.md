@@ -138,6 +138,8 @@ docker compose down
 
 - [x] Dockerコマンドの動作検証、完了。
 
+- [x] feedjira.rb、rss.xmlを削除するか選択(yes/no)を入力待ちで求めるようにしました。Tab補完も使えます。
+
 #### 依存ライブラリのライセンス
 
 > license_finder
