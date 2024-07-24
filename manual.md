@@ -92,6 +92,9 @@ cd nyasocom_oss
 # Docker、環境構築
 docker compose build
 
+# ❌ rubygems依存ライブラリを参照できないため
+docker compose build --no-cache
+
 # Docker、rackup起動
 docker compose up
 
