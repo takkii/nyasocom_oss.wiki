@@ -49,6 +49,9 @@ heat -v
 # nyasocom_ossを複製
 heat init
 
+# nyasocom_frame v1.2.2 ~
+heat ichi
+
 # ひな形自動生成
 heat new [フォルダ名]
 heat new example
